@@ -16,5 +16,6 @@ public class DesignTemplateDTO {
     private String budgetLevel;
     private String style;
     private String priority;
+    private Integer numberOfRooms;
     private List<String> imageUrls;
 }

@@ -21,10 +21,11 @@ public class DesignTemplateController {
             @RequestParam(required = false) String homeType,
             @RequestParam(required = false) String budgetLevel,
             @RequestParam(required = false) String style,
-            @RequestParam(required = false) String priority) {
+            @RequestParam(required = false) String priority,
+            @RequestParam(required = false) Integer numberOfRooms) {
 
         DesignRecommendationRequest request = new DesignRecommendationRequest(
-                homeType, budgetLevel, style, priority
+                homeType, budgetLevel, style, priority , numberOfRooms
         );
 
         return designTemplateService.getRecommendations(request);

@@ -1,0 +1,13 @@
+<header class="top-nav">
+  <div class="brand">InteriorHub</div>
+  <nav class="nav-links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+    <a routerLink="/designs" routerLinkActive="active">Designs</a>
+    <a routerLink="/sessions" routerLinkActive="active">Sessions</a>
+    <a routerLink="/login" routerLinkActive="active">Login</a>
+  </nav>
+</header>
+
+<main class="page">
+  <router-outlet />
+</main>
